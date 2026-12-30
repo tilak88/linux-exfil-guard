@@ -1,0 +1,7 @@
+*.o
+*.skel.h
+vmlinux.h
+build/
+__pycache__/
+.venv/
+results/
